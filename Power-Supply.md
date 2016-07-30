@@ -1,14 +1,16 @@
 #Design
-###Key design parameters
+##Key design parameters
 * 2x 0-24v Outputs
     * 50mA MAXIMUM for each output
 * +12v, -12v, +5v, -5v, +3.3v and -3.3v accessible rails
-    * 1A MAXIMUM for each rail
+    * 10mA MAXIMUM for each rail
 * Draws power from 240v, 50Hz wall output
 * Isolated between wall and output
 
-###EMI Filtering
+##EMI Filtering
 An EMI filter is required before recitifying the AC signal
+
+##AC/DC Conversion
 
 ###Flyback Transformer
 Flyback 
@@ -19,8 +21,9 @@ Flyback
 #Schematics
 The developed schematic
 
-###Components
-
+##Components
+* [PWM Chip - TL494](http://www.digikey.com.au/product-detail/en/texas-instruments/TL494IDR/296-24387-1-ND/2051878)
+* [Transformer]()
 
 #Development
 
