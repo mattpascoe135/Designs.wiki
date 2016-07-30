@@ -29,6 +29,8 @@ The developed schematic are shown below
 * [Transformer]()
 
 #Development
+The circuit schematic shown above was constructed on Verobaord.
 
+##Issues
 
 #Evaluation & Testing
