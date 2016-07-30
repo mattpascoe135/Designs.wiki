@@ -17,9 +17,12 @@ Flyback
 
 ###PWM Controller
 
+###Error detection (Voltage)
+
+###Error detection (Current)
 
 #Schematics
-The developed schematic
+The developed schematic are shown below
 
 ##Components
 * [PWM Chip - TL494](http://www.digikey.com.au/product-detail/en/texas-instruments/TL494IDR/296-24387-1-ND/2051878)
