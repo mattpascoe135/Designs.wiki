@@ -12,8 +12,9 @@ An EMI filter is required before recitifying the AC signal
 
 ##AC/DC Conversion
 
-###Flyback Transformer
-Flyback 
+##Switcher Topologies (Isolated topologies)
+###Flyback Converter
+![Flyback & Forward Converter Schematic](https://i.imgur.com/W6nuqNg.png)
 
 ###PWM Controller
 
