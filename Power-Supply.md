@@ -13,8 +13,14 @@ An EMI filter is required before recitifying the AC signal
 ##AC/DC Conversion
 
 ##Switcher Topologies (Isolated topologies)
-###Flyback Converter
 ![Flyback & Forward Converter Schematic](https://i.imgur.com/W6nuqNg.png)
+![Push-Pull & 2-Switch Forward Converter Schematics](https://i.imgur.com/RMeFShp.png)
+![Half-Bridge & Full Bridge Converter Schematic](https://i.imgur.com/U83yE23.png)
+
+These are the typical typologies that are commonly utilised in isolated power supplies, the table below displays the typical power, characteristics and application of each topology.
+
+![Table for topologies](https://i.imgur.com/qYBJKKx.png)
+
 
 ###PWM Controller
 
