@@ -19,8 +19,9 @@ An EMI filter is required before recitifying the AC signal
 
 These are the typical typologies that are commonly utilised in isolated power supplies, the table below displays the typical power, characteristics and application of each topology.
 
-![Table for topologies](https://i.imgur.com/qYBJKKx.png)
+![Table for topologies](https://i.imgur.com/M6UFPcy.png)
 
+Source for images and tables can be seen in this [link](https://youtu.be/gq-0ZpcGm8E?t=939) by Optimum Design Associates, ~14min.
 
 ###PWM Controller
 
