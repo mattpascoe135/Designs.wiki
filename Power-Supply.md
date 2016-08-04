@@ -2,7 +2,7 @@
 ##Key design parameters
 * 2x 0-24v Outputs
     * 50mA MAXIMUM for each output
-* +12v, -12v, +5v, -5v, +3.3v and -3.3v accessible rails
+* Ideal: +12v, -12v, +5v, -5v, +3.3v and -3.3v accessible rails
     * 10mA MAXIMUM for each rail
 * Draws power from 240v, 50Hz wall output
 * Isolated between wall and output
@@ -23,6 +23,8 @@ These are the typical typologies that are commonly utilised in isolated power su
 
 Source for images and tables can be seen in this [link](https://youtu.be/gq-0ZpcGm8E?t=939) by Optimum Design Associates, ~14min.
 
+Therefore since I am not interested for a power supply which is operating at higher than 200W for my first design I will be looking at designing a SMPS based off of the Flyback Converter.
+
 ###PWM Controller
 
 ###Feedback
@@ -35,7 +37,7 @@ Source for images and tables can be seen in this [link](https://youtu.be/gq-0Zpc
 The developed schematic are shown below
 
 ##Key Components
-* [PWM Chip - TL494](http://www.digikey.com.au/product-detail/en/texas-instruments/TL494IDR/296-24387-1-ND/2051878)
+* PWM Chip - [TL494](http://www.digikey.com.au/product-detail/en/texas-instruments/TL494IDR/296-24387-1-ND/2051878)
 * [Transformer]()
 * [Optoisolators]()
 
