@@ -10,7 +10,9 @@
 ##EMI Filtering
 An EMI filter is required before recitifying the AC signal
 
-##AC/DC Conversion
+##AC/DC & DC/DC Conversion
+##Rectifier
+A basic full bridge rectifier is used to convert the AC wave into a DC wave. A filtering capacitor was used to 
 
 ##Switcher Topologies (Isolated topologies)
 ![Flyback & Forward Converter Schematic](https://i.imgur.com/W6nuqNg.png)
