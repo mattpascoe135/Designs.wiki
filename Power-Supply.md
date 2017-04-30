@@ -1,5 +1,7 @@
 #Design
+
 ##Key design parameters
+
 * 2x 0-24v Outputs
     * 50mA MAXIMUM for each output
 * Ideal: +12v, -12v, +5v, -5v, +3.3v and -3.3v accessible rails
@@ -41,8 +43,11 @@ Therefore since I am not interested for a power supply which is operating at hig
 The developed schematic are shown below
 
 ##Key Components
+
 * PWM Chip - [TL494](http://www.digikey.com.au/product-detail/en/texas-instruments/TL494IDR/296-24387-1-ND/2051878)
+
 * [Transformer]()
+
 * [Optoisolators]()
 
 
